@@ -1,6 +1,6 @@
-# 🧠 LocalPsych — Privacy-First Empathetic AI via Specialized Fine-Tuning
+# LocalPsych
 
-## Beyond Helpfulness: Specialized Fine-Tuning for Empathetic, Locally-Deployable AI with Gemma 4 E4B and QLoRA
+## SFT for empathetic, local AI with Gemma 4 E4B and QLoRA
 
 > **A domain-specialized fine-tuning project that adapts Google's Gemma 4 E4B-it to produce empathetic, therapeutically-informed psychological guidance — designed from the outset for local, privacy-preserving deployment.**
 
